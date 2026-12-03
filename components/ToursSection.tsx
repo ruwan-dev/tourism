@@ -83,11 +83,14 @@ export default function ToursSection() {
   const { multidayTours, experiences, uniqueExperiences } = toursData;
 
   return (
-    <div className="space-y-20 py-16 max-w-7xl mx-auto px-4 overflow-hidden">
+    <div className="w-full">
       
       {/* SECTION 1: MULTI-DAY TOURS */}
-      <section>
-        <div className="mb-8">
+      <section 
+        id="multiday" 
+        className="snap-start snap-always scroll-mt-20 min-h-[100dvh] flex flex-col justify-center py-10 md:py-16 max-w-7xl mx-auto px-4 w-full"
+      >
+        <div className="mb-6 md:mb-8">
           <h2 className="text-3xl font-bold text-blue-900">Multi-day Tours</h2>
           <div className="h-1 w-16 bg-amber-500 mt-2"></div>
         </div>
@@ -138,8 +141,11 @@ export default function ToursSection() {
       </section>
 
       {/* SECTION 2: DAY EXPERIENCES */}
-      <section>
-        <div className="mb-8">
+      <section 
+        id="experiences" 
+        className="snap-start snap-always scroll-mt-20 min-h-[100dvh] flex flex-col justify-center py-10 md:py-16 max-w-7xl mx-auto px-4 w-full border-t border-gray-100"
+      >
+        <div className="mb-6 md:mb-8">
           <h2 className="text-3xl font-bold text-blue-900">Day Experiences</h2>
           <div className="h-1 w-16 bg-amber-500 mt-2"></div>
         </div>
@@ -190,8 +196,11 @@ export default function ToursSection() {
       </section>
 
       {/* SECTION 3: UNIQUE EXPERIENCES */}
-      <section>
-        <div className="mb-8">
+      <section 
+        id="unique" 
+        className="snap-start snap-always scroll-mt-20 min-h-[100dvh] flex flex-col justify-center py-10 md:py-16 max-w-7xl mx-auto px-4 w-full border-t border-gray-100"
+      >
+        <div className="mb-6 md:mb-8">
           <h2 className="text-3xl font-bold text-blue-900">Other Unique Experiences</h2>
           <div className="h-1 w-16 bg-amber-500 mt-2"></div>
         </div>

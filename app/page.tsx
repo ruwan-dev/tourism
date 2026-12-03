@@ -2,22 +2,22 @@
 import HeroSlider from "@/components/HeroSlider";
 import AboutUs from "@/components/AboutUs";
 import ToursSection from "@/components/ToursSection";
-import ContactUs from "@/components/ContactUs"; // ContactUs component එක import කිරීම
+import ContactUs from "@/components/ContactUs";
+import ScrollSnapHandler from "@/components/ScrollSnapHandler";
 import { User, Leaf, MapPin } from "lucide-react"; 
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-gray-50 text-gray-800">
-      
+      <ScrollSnapHandler />
+
       {/* --- HERO & USPS WRAPPER --- */}
-      {/* 📌 Navbar එක fixed කර ඇති නිසා, Hero section එක කෙලින්ම ඉහළින්ම ආරම්භ වේ */}
-      <section className="relative w-full bg-black">
+      <section id="hero" className="relative w-full bg-black h-[100dvh] min-h-[100dvh] snap-start snap-always overflow-hidden">
         
         {/* 1. Hero Slider */}
         <HeroSlider />
 
         {/* --- USPs SECTION --- */}
-        {/* 📌 pb-14 වෙනුවට pb-28 md:pb-36 ලබා දී Icons තවත් ඉහළට ගෙන ඇත */}
         <div className="absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-black via-black/60 to-transparent pt-40 pb-28 md:pb-36 pointer-events-none">
           
           <div className="max-w-6xl mx-auto px-4 grid grid-cols-3 gap-3 md:gap-8 text-center text-white pointer-events-auto">
@@ -69,14 +69,10 @@ export default function Home() {
       <ToursSection />
 
       {/* 3. About Us Component */}
-      <section id="about">
-        <AboutUs />
-      </section>
+      <AboutUs />
 
       {/* 4. Contact Us Component */}
-      <section id="contact">
-        <ContactUs />
-      </section>
+      <ContactUs />
 
     </main>
   );

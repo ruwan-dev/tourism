@@ -1,115 +1,962 @@
 {
   "multidayTours": [
     {
-      "title": "Sri Lanka Highlights -11 Days - 10 Nights",
-      "slug": "sri-lanka-highlights-11-days-10-nights",
-      "price": 2200,
-      "duration": "",
-      "route": "Negombo -Dambulla- Kandy- Nuwara eliya - Ella - Miirissa - Colombo",
-      "routeImage": "/images/multiday/multiday/map/Classic Sri Lanka.png",
-      "image": "/images/multiday/classicsrilanka.png",
-      "imageAlt": "best of sri lanka round tour",
-      "gallery": [
-        {
-          "url": "/images/multiday/Beach.png",
-          "alt": "Negombo beach"
-        },
-        {
-          "url": "/images/multiday/Toddy tapping.png",
-          "alt": "Toddy tapping Sri Lanka"
-        },
-        {
-          "url": "/images/multiday/Village Tour.png",
-          "alt": "village life Sri Lanka"
-        },
-        {
-          "url": "/images/multiday/Dambulla Cave temple.png",
-          "alt": "Dambulla Cave Temple"
-        },
-        {
-          "url": "/images/multiday/Sigiriya.png",
-          "alt": "Sigirya / Lion rock"
-        },
-        {
-          "url": "/images/multiday/elephant safari.png",
-          "alt": "habarana elephant safari/ minneriya national park"
-        },
-        {
-          "url": "/images/multiday/vegetable market.png",
-          "alt": "dambulla vegetable market visit"
-        },
-        {
-          "url": "/images/multiday/temple of the tooth.png",
-          "alt": "kandy tooth relic temple"
-        },
-        {
-          "url": "/images/multiday/Tea plantation.png",
-          "alt": "ceylon tea plantation nuwaraeliya"
-        },
-        {
-          "url": "/images/multiday/high tea.png",
-          "alt": "grand hotel nuwaraeliya high tea"
-        },
-        {
-          "url": "/images/multiday/waterfall.png",
-          "alt": "Ramboda Falls"
-        },
-        {
-          "url": "/images/multiday/Train ride.png",
-          "alt": "kandy to ella train"
-        },
-        {
-          "url": "/images/multiday/Hike.png",
-          "alt": "Little Adams peak"
-        },
-        {
-          "url": "/images/multiday/Galle fort.png",
-          "alt": "galle dutch fort"
-        },
-        {
-          "url": "/images/multiday/Pettah market.png",
-          "alt": "pettah market red mosque colombo"
-        }
-      ],
-      "description": "Discover a country where ancient civilizations, lush landscapes, and vibrant communities come together to create unforgettable experiences. Our Sri Lanka Highlights Tour is thoughtfully designed for travelers who want to see the island's iconic attractions while gaining a genuine understanding of its people, traditions, and way of life.\n\nTravel through centuries of history as you explore sacred temples, ancient kingdoms, and magnificent fortresses that tell the story of one of Asia's oldest civilizations. Journey into the cool tea-covered hills, admire cascading waterfalls, and experience one of the world's most scenic train rides before unwinding on the island's beautiful southern coastline.\nAlong the way, you'll enjoy authentic Sri Lankan cuisine, meet welcoming local communities, and experience traditions that continue to shape everyday life. Every destination has been carefully chosen to balance famous landmarks with meaningful cultural encounters and breathtaking natural beauty.\n\nYour comfort is equally important. Stay in a handpicked selection of quality hotels, from comfortable 3-star properties to charming boutique accommodations that reflect the character of each region. Throughout your journey, you'll be accompanied by experienced licensed tour guides who share not only the history of each destination but also the stories, customs, and local insights that bring Sri Lanka to life.\n\nThis is more than a sightseeing holiday. It is an opportunity to connect with the island, understand its heritage, appreciate its diverse landscapes, and return home with memories that go beyond photographs.\nWhether it is your first visit or a long-awaited journey, this tour offers a carefully curated introduction to the very best of Sri Lanka.",
+      "title": "Explore ella in deep-Tea, Culture & Hidden Places",
+      "slug": "explore-ella-in-deep-tea-culture-hidden-places",
+      "price": 70,
+      "duration": "9 hours",
+      "route": "Ella city and around",
+      "routeImage": "/images/multiday/ellafuldaymap.png",
+      "image": "/images/multiday/ellafullday.png",
+      "imageAlt": "Explore Ella with a licensed guide",
+      "gallery": [],
+      "description": "This is not just a sightseeing tour—it's an opportunity to understand the soul of Ella.\n\nJoin us, for an immersive full-day journey through the mountains, tea country, culture, and hidden corners that make Ella truly special. Along the way, I'll share stories and insights about Sri Lanka's tea heritage, local traditions, ecology, and daily life, helping you experience Ella beyond the typical tourist trail.\n\nWe'll begin the day with a peaceful sunrise hike and breath-taking mountain scenery before exploring tea plantations where you'll learn about the history, cultivation, and unique characteristics that make Ceylon Tea famous around the world. Rather than simply stopping for photos, we'll discover how tea shapes the landscape, culture, and lives of the people of the hill country.\n\nThroughout the day, we'll visit a combination of iconic landmarks and lesser-known places that many visitors miss. Depending on the season and conditions, you may discover hidden viewpoints, natural pools, village surroundings, temples, and beautiful landscapes while hearing stories that bring these places to life. We'll also enjoy authentic Sri Lankan flavors, local snacks, and moments that allow you to connect with the culture and rhythm of life in the hills.\n\nThis experience is perfect for curious travelers who want more than a checklist of attractions. Whether you love nature, photography, culture, tea, or simply meaningful travel experiences, this journey is designed to help you see Ella—and understand it.\n",
       "seo": {
-        "metaTitle": "Sri Lanka highlights - 11 Days- 10 NIghts",
-        "metaDescription": "Experience the best of Sri Lanka through its rich heritage, spectacular landscapes, authentic local life, and carefully crafted journeys. From scenic train rides to boutique stays and meaningful cultural encounters, discover a holiday that leaves you with a deeper connection to the island."
+        "metaTitle": "Explore Ella in Deep | Hidden Gems & Local Experiences",
+        "metaDescription": "Explore Ella in depth with a local guide—hike hidden trails, discover waterfalls, tea plantations, villages, temples, and the iconic Nine Arches Bridge"
       },
       "whyLove": [
-        "Go beyond sightseeing and connect with the island’s people, traditions, cuisine, and everyday way of life through authentic cultural experiences.",
-        "Explore the remnants of fallen kingdoms, sacred temples, historic sites, and legendary fortresses that showcase the island’s rich cultural legacy spanning over 2,500 years.",
-        "Experience diverse landscapes, waterfalls, forests, and incredible wildlife in one unforgettable journey.",
-        "Enjoy a well-paced journey combining heritage exploration, nature experiences, scenic travel, beach relaxation, and meaningful encounters.",
-        "This journey is designed to give you a deeper understanding of Sri Lanka—its landscapes, communities, traditions, and the stories that make the island special."
+        "Go beyond the tourist trail",
+        "Explore with a licensed local guide",
+        "Hidden waterfalls & nature",
+        "Experience real village life",
+        "Culture beyond the landmarks",
+        "ee Ella from different perspectives"
       ],
       "inclusions": {
-        "destinations": "",
-        "meals": "",
+        "destinations": "Ella , Sri Lanka",
+        "meals": "snacks and tea , Local Lunch, Street food tastings",
+        "transport": "Airconditioned Car/ Van/ Mini car ",
+        "accommodation": "Not included",
+        "includedActivities": [
+          "Sunrise Hike to Little Adam’s Peak: Begin your day with a breathtaking sunrise view from Little Adam’s Peak, offering panoramic vistas of the surrounding landscapes.",
+          "Nature Walk: Engage in a guided walk to learn about the region's diverse flora and fauna, accompanied by storytelling that brings the environment to life.",
+          "Tea Plantation Visit: Discover the process of Ceylon tea production and understand the unique characteristics of Uva teas during a visit to a local tea plantation",
+          "Visit Nine Arches Bridge: Visit the iconic colonial-era Nine Arches Bridge, a marvel of engineering and a popular photo spot.",
+          "Airbnb",
+          "Village Temple Exploration: Delve into Buddhist philosophy and Sri Lankan culture with a visit to a serene village temple.",
+          "Airbnb",
+          "Short Train Ride: Experience a 15-minute train journey, offering scenic views and the chance to ride over the Nine Arches Bridge.",
+          "Natural Pools: Relax and unwind in tranquil natural pools, surrounded by lush greenery.",
+          "Local Lunch and Street Food Tastings: Savor the authentic flavors of Ella with a traditional local lunch and samples of various street foods and fruits."
+        ],
+        "optionalActivities": [
+          "Tea Factory Visit- 10 USD per person",
+          "Tea Tasting - 5 USD per person"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Physical Level: 2/5",
+          "kids - 6 years or above - should be accompanied with guardian",
+          "Easy-to-moderate walking",
+          "Gentle climbs and uneven paths",
+          "Explore nature, villages and tea plantations",
+          "Perfect for slow travelers",
+          "More than just sightseeing",
+          "Take time to explore Ella in depth"
+        ],
+        "visas": [
+          "n/R"
+        ],
+        "accommodation": [
+          "N/R"
+        ],
+        "joiningPoint": [
+          "Travelling Thrills Ella Visitor Center , Railway Station Road, Ella. ( share us your hotel, we will pick you from there, if you stay closer to ella city)"
+        ]
+      },
+      "itinerary": []
+    },
+    {
+      "title": "Soul of Sri Lanka",
+      "slug": "soul-of-sri-lanka",
+      "price": 1550,
+      "duration": "7 Days",
+      "route": "Colombo - Kandy - Dambulla - Negombo",
+      "routeImage": "/images/multiday/soulsrilankamap.png",
+      "image": "/images/multiday/soul of sri lanka map.png",
+      "imageAlt": "7 day Sri Lanka round tour exploring cultural heritage, wildlife, village life and scenic landscapes",
+      "gallery": [],
+      "description": "Experience the essence of Sri Lanka in seven carefully curated days, where ancient history, remarkable architecture, wildlife, local life, and wellness come together in one journey.\n\nClimb the legendary Lion Rock of Sigiriya, explore the ancient Dambulla Cave Temple, and experience the sacred Temple of the Tooth in Kandy. Venture into the wild on safari, step into rural village life, and watch Sri Lanka’s landscapes unfold as you travel from one region to another.\n\nStay in handpicked hotels where distinctive architecture, character, and setting become part of the journey itself.\n\nFinally, slow down at a traditional Ayurveda retreat in Negombo, where restorative ayurveda treatments offer a peaceful conclusion to your Sri Lankan adventure.",
+      "seo": {
+        "metaTitle": "7 Day Sri Lanka Tour | Culture, Wildlife & Ayurveda",
+        "metaDescription": "Discover Sri Lanka in 7 days through ancient history, iconic architecture, wildlife, village life and Ayurveda—a carefully curated journey across the island"
+      },
+      "whyLove": [
+        "See Sri Lanka’s Icons, Feel the Stories – climb Sigiriya Lion Rock and step into the ancient worlds of Dambulla Cave Temple and Kandy’s Temple of the Tooth.",
+        "Experience More Than the Highlights – meet local communities, discover village life, explore changing landscapes, and experience the culture beyond famous landmarks.",
+        "Go From Ancient Kingdoms to the Wild – combine history and architecture with an exciting wildlife safari and encounters with Sri Lanka’s natural side.",
+        "Stay Somewhere Worth Remembering – enjoy handpicked hotels where remarkable architecture, atmosphere, and surroundings become part of your travel experience.",
+        "Finish Slowly – after days of exploring, unwind at an Ayurveda retreat with traditional treatments and time to simply relax."
+      ],
+      "inclusions": {
+        "destinations": "Colombo - Kandy- Dambulla- Negombo",
+        "meals": "7 Breakfasts , 2 Lunches",
+        "transport": "By Car / Van / Mini Coach",
+        "accommodation": "hotel -6 nights",
+        "includedActivities": [
+          "Colombo City Tour",
+          "Temple of the Sacred Tooth Relic Visit",
+          "Tea Plantation Walk & Tea Factory Visit",
+          "Gem Museum and Lapidary",
+          "Dambulla Cave Temple Visit",
+          "Wildlife Safari – Minneriya or Kaudulla National Park",
+          "Sigiriya Lion Rock Climb",
+          "Traditional Village Experience",
+          "Traditional Ayurveda Treatments",
+          "Featured Architectural Hotel Stays"
+        ],
+        "optionalActivities": [
+          "Kandy Botanical Garden Tour - approximately 12 USD per person"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "A Little of Everything – ideal if you want to experience Sri Lanka’s history, architecture, wildlife, landscapes, village life, local culture, and Ayurveda in one journey.",
+          "Be Ready for Some Adventure – climbing Sigiriya Lion Rock is the most physically demanding activity, involving many steps, steep sections, and exposure to the sun. A reasonable level of fitness is recommended.",
+          "Respect Local & Sacred Traditions – when visiting Buddhist temples, shoulders and knees should be covered, hats and footwear must be removed, and respectful behaviour is expected. At some religious sites, you may also be asked to uncover your head.",
+          "Expect Some Longer Drives – this is a round tour covering several regions, so some days involve a few hours on the road. We balance the driving with sightseeing, experiences, scenic stops, and comfortable stays.",
+          "Comfort with Character – enjoy carefully selected hotels where distinctive architecture, landscapes, and atmosphere become part of your Sri Lankan experience.",
+          "Finish at a Slower Pace – after several active days, your final stay at an Ayurveda retreat gives you time to relax and experience traditional treatments."
+        ],
+        "visas": [
+          "Not included"
+        ],
+        "accommodation": [
+          "6 Nights of Carefully Selected Accommodation – all stays are in 4-star hotels or above, chosen for comfort, service, and location.",
+          "Featured Architectural Stays – selected nights include distinctive hotels where architecture, design, and connection with the surrounding landscape become part of the travel experience.",
+          "More Than Just a Place to Sleep – we select properties that add character to the journey and complement the destinations you explore.",
+          "Ayurveda Retreat Stay – your final stay is at a traditional Ayurveda retreat, giving you time to slow down, experience included treatments, and finish the journey feeling relaxed and refreshed."
+        ],
+        "joiningPoint": [
+          "Bandaranaike Airport. We provide airport transfers. You can join at colombo too. Please write to us for more information."
+        ]
+      },
+      "itinerary": [
+        {
+          "title": "Day 1 ) Colombo",
+          "desc": "Meet your tour leader on arrival and transfer approximately 40 minutes to Colombo. After checking in, take some time to settle in and relax.\n\nIn the late afternoon, join your tour leader for a 30-minute welcome meeting to get to know the journey ahead, followed by a relaxed 2-hour Colombo city tour exploring the city’s heritage, landmarks, and lively streets.\n\nEnd your first day in Sri Lanka with a welcome dinner, a perfect introduction to the flavours and hospitality of the island."
+        },
+        {
+          "title": "Day 2) Kandy",
+          "desc": "Drive approximately 4 hours to Kandy, stopping en route to explore the Royal Botanical Gardens. In the evening, visit the sacred Temple of the Tooth Relic, with the option to experience a traditional Kandyan cultural dance performance."
+        },
+        {
+          "title": "Day 3) Kandy",
+          "desc": "Begin with panoramic views from a Kandy city viewpoint, followed by a 2 km walk through a tea plantation and local community. Visit a tea factory to discover the Ceylon tea-making process, then explore a gem museum and lapidary to learn about Sri Lanka’s gemstones, traditional cutting and polishing, and Kandy’s renowned jewellery craftsmanship. End the day with a relaxed evening walk through Kandy."
+        },
+        {
+          "title": "Day 4 ) Dambulla",
+          "desc": "Travel from Kandy towards Sigiriya, exploring the cultural and rural landscapes of Sri Lanka’s Cultural Triangle. en route visit spice farm and visit a local vegetable market to experience everyday life, followed by the spectacular Dambulla Cave Temple, renowned for its ancient Buddhist statues and murals\nLater, enjoy a wildlife safari at Minneriya or Kaudulla National Park. Stay at Famous Heritance Kandalama 5 star luxury hotel which was designed by renowned Sri Lankan architect Geoffrey Bawa"
+        },
+        {
+          "title": "Day 5 ) Dambulla",
+          "desc": "Start early with a sunrise climb of Sigiriya Lion Rock, exploring the ancient fortress as the morning landscape comes to life. After returning to the hotel for breakfast and some rest, experience local village life and enjoy a traditional Sri Lankan lunch. Spend the evening at leisure, with the option to relax with Ayurveda treatments or head out for another wildlife safari."
+        },
+        {
+          "title": "Day 6 ) Negombo",
+          "desc": "Leave Dambulla and travel to Negombo, where you’ll check in to a traditional Ayurveda retreat. Settle in and enjoy your first Ayurveda treatment session, followed by time to relax. In the evening, come together for a special farewell dinner, sharing the final evening of your Sri Lankan journey."
+        },
+        {
+          "title": "Day 7) Departure",
+          "desc": "Enjoy your second Ayurveda treatment and a peaceful final morning at the retreat. When it’s time to say Ayubowan, we’ll arrange your airport transfer. Leave Sri Lanka with unforgettable stories, experiences, and memories to carry home."
+        }
+      ]
+    },
+    {
+      "title": "Ceylon Chronicles - Heritage Tour",
+      "slug": "ceylon-chronicles-heritage-tour",
+      "price": 0,
+      "duration": "15 Days -14 NIghts ",
+      "route": "Negombo- Anuradapura - Trincomalee- Sigiriya - Kandy - Ella - Galle - Colombo",
+      "routeImage": "/images/multiday/ceylon chronicles map.png",
+      "image": "/images/multiday/ceylon chronicles main.png",
+      "imageAlt": "Sigiriya Rock Fortress on a Sri Lanka heritage journey through Anuradhapura, Kandy, Ella and Galle",
+      "gallery": [],
+      "description": "Journey through the heart of Sri Lanka, from the coastal charm of Negombo to the ancient kingdoms of Anuradhapura and Sigiriya, the cultural traditions of Kandy, and the tea-covered hills of Ella. Continue to the coast to experience beautiful beaches and the historic streets of Galle, before finishing in vibrant Colombo.\n\nDesigned with a strong heritage and cultural focus, this journey brings together UNESCO World Heritage Sites, ancient Buddhist monuments, local communities, traditional food, living customs and stories from Sri Lanka’s past. Along the way, experience everyday local life beyond the major attractions, while enjoying the island’s changing landscapes — from ancient cities and mountain country to tropical beaches.\n\nIt’s a journey for travelers who want to see Sri Lanka’s highlights while understanding the history, people and culture behind them.",
+      "seo": {
+        "metaTitle": "Sri Lanka Heritage & Cultural Tour | Travelling Thrills",
+        "metaDescription": "Discover Sri Lanka’s ancient cities, UNESCO heritage sites, local culture and beaches on a journey through Anuradhapura, Trincomalee, Sigiriya, Kandy, Ella and Galle."
+      },
+      "whyLove": [
+        "Step into Sri Lanka’s history — explore ancient kingdoms, sacred temples and UNESCO heritage sites.",
+        "Capture unforgettable moments — from ancient ruins and dramatic landscapes to colorful local life and tropical sunsets.",
+        "Experience authentic village life — meet local communities and discover traditions, food and everyday life.",
+        "Encounter Sri Lanka’s wild side — add wildlife experiences and discover the island’s remarkable natural diversity.",
+        "End by the Indian Ocean — unwind on tropical beaches and explore the historic coastal charm of Galle."
+      ],
+      "inclusions": {
+        "destinations": "Sri Lanka",
+        "meals": "15 Breakfasts - 1 Lunch - 1 Dinner",
+        "transport": "Car / Van/ Mini Coach",
+        "accommodation": "Hotels - 14 Nights",
+        "includedActivities": [
+          "Visit Yapahuwa Rock Fortress",
+          "Visit Anuradapura Sacred City",
+          "Visit Fort Federick Trincomalee and visit Koneshwaram Hindu Temple",
+          "Village Experience and Local Lunch",
+          "Visit Sigiriya Rock Fortress",
+          "Elephant Safari at Habarana",
+          "Visit Dabulla Golden Cave Temmple",
+          "Visit Dabulla Wholesale vegetable market",
+          "Visit Kandy Tooth Relic Temple",
+          "Kandy City Tour",
+          "Tea factory visit",
+          "Train Ride - Nanuoya to Demodara",
+          "Visit NIne arches bridge",
+          "Sunrise Hike to Little Adamspeak",
+          "Galle fort walk",
+          "Colombo City Tour"
+        ],
+        "optionalActivities": [
+          "Fish Market visit - Negombo",
+          "Dolphin watching Trincomalee - March to October is th best period",
+          "Pidurangala Hike",
+          "Yala National Park Safari",
+          "Whale watching at Mirissa",
+          "Kandy Tuk tuk tour"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Physical level: 2–3/5 — generally easy to moderate, with walking, steps and some uneven ground at heritage sites.",
+          "Made for culture lovers — ancient kingdoms, Buddhist traditions, historical sites and local ways of life are at the heart of this journey.",
+          "Expect regular temple visits — modest clothing and removing footwear are required at many sacred sites.",
+          "Enjoy two beach breaks — unwind in Trincomalee during the first week, then enjoy a second coastal stay in Galle toward the end of the journey.",
+          "Be ready for longer travel days — covering several regions means some extended drives, balanced with diverse scenery and experiences.",
+          "More than sightseeing — discover village life, wildlife, local stories and everyday Sri Lankan culture along the way."
+        ],
+        "visas": [
+          "Not Included"
+        ],
+        "accommodation": [
+          "Enjoy 14 nights of comfortable accommodation on a bed & breakfast basis, with twin-sharing rooms included as standard. We use a mix of unique boutique stays and 2-star or above hotels, selected according to the destination and availability. Single rooms with a supplement or double-bed rooms can be requested, subject to availability. Wherever possible, stays are chosen for their comfort, character and connection to the destination."
+        ],
+        "joiningPoint": [
+          "Airport transfer is included, or you can meet us at the first hotel in Negombo for the group welcome meeting. Confirmed hotel details will be shared with your final itinerary."
+        ]
+      },
+      "itinerary": [
+        {
+          "title": "Day 1) Negombo",
+          "desc": "Arrive at Bandaranaike International Airport (CMB), where your adventure begins. You’ll be greeted and whisked away in a private transfer to your hotel in the charming coastal town of Negombo.\nAfter checking in, unwind on the pristine Negombo Beach, letting the gentle waves and golden sands set the tone for your journey. \nIn the evening, a welcome meeting is scheduled for 5:30 PM at the hotel, where guests will meet their tour leader and fellow travelers. During this meeting, the tour plan will be outlined, providing an overview of the upcoming itinerary. Following the meeting, guests have the option to join a welcome dinner, featuring Negombo's famous seafood cuisine. This provides an opportunity to immerse in the coastal atmosphere and enjoy delicious local flavors."
+        },
+        {
+          "title": "Day 2) Anuradapura",
+          "desc": "After enjoying breakfast in Negombo, depart around 8:00 AM for a scenic 3-hour drive to Yapahuwa. Explore the Yapahuwa Rock Fortress, including the Lion Staircase and museum, arriving around 11:00 AM. Continue the journey at 1:00 PM, arriving in Anuradhapura around 3:00 PM. Check into your accommodation and enjoy a leisurely afternoon and evening, relaxing and dining at a local restaurant. Unwind and prepare for the next day's adventures."
+        },
+        {
+          "title": "Day 3) Anuradapura",
+          "desc": "Begin your day with breakfast at your hotel before setting off on a cycling tour of Anuradhapura's Sacred City. Start at 8:00 AM with a visit to the sacred Sri Maha Bodhi tree, followed by the impressive Ruwanwelisaya and Jetavanaramaya stupas. Then explore the extensive Abhayagiri Monastery complex. After a lunch break at 1:30 PM, continue your ride to the serene Samadhi Buddha statue, a symbol of tranquility and meditation. Spend the late afternoon and early evening at leisure, or take the opportunity to observe pilgrims and their rituals around the great stupas. Return to your hotel by 3:30 PM, freshen up, and enjoy dinner at a local restaurant or your hotel, reflecting on the day's enriching experiences."
+        },
+        {
+          "title": "Day 4 ) Trincomalee",
+          "desc": "Enjoy a leisurely breakfast before departing for the coastal city of Trincomalee. The drive offers scenic views of the countryside.\nOnce in Trincomalee, a visit to the iconic Koneswaram Temple, perched on a cliff with breathtaking views of the ocean. Explore the historic Fort Frederick, rich in colonial history. Then, check into your beachside resort and spend the afternoon at leisure, exploring the vibrant town or simply relaxing by the beach. The turquoise waters and serene beaches of Trincomalee provide the perfect backdrop for a relaxing evening"
+        },
+        {
+          "title": "Day 5) Trincomalee",
+          "desc": "Spend a relaxing full day enjoying the beautiful beaches of Trincomalee. Start your day with a leisurely breakfast at your beachside resort. The rest of the day is yours to unwind on the pristine sands and swim in the clear, turquoise waters. \nFor those looking for adventure, optional activities include snorkeling at Pigeon Island, where you can explore vibrant coral reefs and marine life. Depending on the season (typically from May to October), you can also opt for a thrilling whale watching excursion, where you might spot majestic blue whales and dolphins. End your day with a serene beachside dinner, basking in the tranquility of Trincomalee's stunning coastline"
+        },
+        {
+          "title": "Day 6) Habarana",
+          "desc": "Habarana After the breakfast, journey to Habarana, a central location for exploring Sri Lanka’s cultural triangle. Drive to a traditional village and experience the local way of life and the flavours of Sri Lankan cuisine. \n\nCheck into your hotel and prepare for an evening filled with adventure. Opt for an elephant safari or visit the nearby Minneriya National Park, Kawudulla or Hurulu Eco park famous for its large gatherings of wild elephants"
+        },
+        {
+          "title": "Day 7) Habarana",
+          "desc": "Spend another day in Habarana with a morning climb of the iconic Sigiriya Lion’s Rock, a UNESCO World Heritage Site. Climb around 1,200 steps through ancient gardens, past the famous frescoes and Lion’s Paw entrance, before reaching the ruins of the summit fortress and its spectacular panoramic views. In the afternoon, unwind with an Ayurvedic treatment. In the evening, you can optionally hike Pidurangala Rock for beautiful sunset views overlooking Sigiriya before returning to your hotel."
+        },
+        {
+          "title": "Day 8) Kandy",
+          "desc": "Today, travel to the cultural capital of Kandy. En route, stop at the Dambulla Cave Temple, a UNESCO World Heritage site featuring stunning Buddhist murals and statues. Visit the wholesale vegetable and fruits market of Dambulla and Spice cultivations at Matale. Arrive in Kandy and check into your hotel. In the evening, take a serene walk around Kandy Lake, soaking in the spiritual atmosphere of this historic city.(Optional)"
+        },
+        {
+          "title": "Day 9) Kandy",
+          "desc": "Begin with the Temple of the Sacred Tooth Relic, one of Sri Lanka’s most revered Buddhist sites. Experience its sacred atmosphere, traditional rituals, intricate architecture and the sounds of ceremonial drumming.\n\nContinue to a gem museum and lapidary to discover Sri Lanka’s long connection with precious stones and learn about traditional gem cutting and polishing.\n\nNext, visit the Royal Botanical Gardens in Peradeniya for an included guided experience with a botanist, exploring its remarkable collection of orchids, tropical plants and impressive trees.\n\nKandy is also renowned for its traditional craftsmanship, making this a great opportunity to browse for gems and jewellery, batik, wood carvings, textiles and other locally made souvenirs.\nIn the evening, you can optionally attend a Kandyan cultural dance show, featuring traditional music, colourful costumes, energetic dances and fire performances"
+        },
+        {
+          "title": "Day 10) Ella",
+          "desc": "Travel into Sri Lanka’s beautiful hill country, where winding roads pass through misty mountains, cascading waterfalls and endless tea-covered slopes. En route to Nuwara Eliya, stop at a tea plantation and factory to see how world-famous Ceylon tea is grown and produced.\n\nContinue to Nanu Oya Railway Station and board one of Sri Lanka’s most scenic train journeys towards Demodara, travelling through tea estates, mountain villages, forests and valleys. Arrive in the Ella region after a memorable journey through the heart of the central highlands."
+        },
+        {
+          "title": "Day 11) Ella",
+          "desc": "Start your day with a sunrise hike to Little Adam’s Peak, offering panoramic views of the surrounding countryside. Visit the iconic Nine Arches Bridge, a marvel of colonial engineering, and the beautiful Ravana Falls. Spend the evening exploring the quaint town of Ella and dining at a local café."
+        },
+        {
+          "title": "Day 12) Galle",
+          "desc": "Travel from Ella towards the southern coast, with an optional safari at Yala or Udawalawe National Park. Yala is renowned for its diverse wildlife and leopard habitat, while Udawalawe is particularly famous for wild elephants and its open landscapes.\n\nContinue to Galle, a historic coastal city where colonial heritage meets the Indian Ocean, with its famous UNESCO-listed fort adding a unique character to the destination. Spend the rest of the day relaxing at Unawatuna or Jungle Beach, enjoying the tropical coastline, clear waters and laid-back atmosphere. End the day with dinner at a beachfront restaurant."
+        },
+        {
+          "title": "Day 13) Galle",
+          "desc": "Enjoy a leisurely morning in Galle, with time to relax by the beach, explore at your own pace or simply enjoy the coastal atmosphere. In the evening, join a guided walk through Galle Fort, a UNESCO World Heritage Site shaped by centuries of Portuguese, Dutch and British influence. Wander along its historic ramparts, colonial streets and landmarks while discovering the stories behind this remarkable fortified city. Finish the walk around sunset, when the fort and Indian Ocean create one of Galle’s most memorable scenes."
+        },
+        {
+          "title": "Day 14) Colombo",
+          "desc": "Travel to Colombo, Sri Lanka’s lively commercial capital, and check in to your hotel. Set out on a city tour, driving past famous landmarks, colonial buildings and the modern skyline. Visit the Gangaramaya Temple, explore the colourful streets of Pettah, and enjoy the oceanfront atmosphere at Galle Face Green.\n\nIn the evening, the group is invited to join an optional farewell dinner — a final chance to come together, share favourite moments from the journey and say goodbye before your Sri Lankan adventure comes to an end."
+        },
+        {
+          "title": "Day 15) Departure",
+          "desc": "Your Sri Lankan journey comes to an end today, with departure transfers arranged according to your flight schedule. Take home more than photographs — carry with you the stories, discoveries and special moments gathered across the island. As you say Ayubowan to Sri Lanka, we hope a little piece of the island travels home with you and inspires you to return one day."
+        }
+      ]
+    },
+    {
+      "title": "Hills and Waves - Sri Lanka Hiking & Beach Adventure",
+      "slug": "hills-and-waves-sri-lanka-hiking-beach-adventure",
+      "price": 1900,
+      "duration": "14",
+      "route": "Negombo - Knuckles - Kandy- Nuwaraeliya - Haputale - Hiriketiya- Mirissa - Colombo",
+      "routeImage": "/images/multiday/hills and waves map.png",
+      "image": "/images/multiday/hills and waves.png",
+      "imageAlt": "Sri Lanka hiking and beach tour through scenic highlands and tropical coast",
+      "gallery": [],
+      "description": "Spend 15 unforgettable days journeying across Sri Lanka, from ancient kingdoms and dramatic mountain ranges to endless tea-covered hills and the warm waters of the Indian Ocean. Climb the legendary Sigiriya Rock Fortress, venture into the wild landscapes and rich biodiversity of the Knuckles Mountain Range, and travel deeper into the highlands to hike through the rolling tea estates and mountain villages of Lipton’s historic tea country.\n\nAs the scenery changes, so does the experience—meet local communities, taste regional food, travel through small towns and villages, and discover the everyday life behind Sri Lanka’s landscapes. Eventually, leave the misty hills behind and descend towards the tropical southern coast, where pristine beaches, ocean adventures and laid-back beach time await.\n\nLed by licensed guides, Hills & Waves is made for adventurous travellers who want to hike, explore, connect and experience Sri Lanka beyond the usual tourist trail.",
+      "seo": {
+        "metaTitle": "Hills & Waves | Sri Lanka Hiking & Beach Tour",
+        "metaDescription": "Hike through Sri Lanka’s scenic highlands, tea country and mountain trails, then unwind on tropical beaches on this hiking and beach adventure."
+      },
+      "whyLove": [
+        "Journey from ancient kingdoms to mountain wilderness – climb the iconic Sigiriya Rock Fortress before travelling into the spectacular Knuckles Mountain Range, where rugged peaks, forests, waterfalls and rich biodiversity create some of Sri Lanka’s most rewarding hiking landscapes.",
+        "Experience the culture and energy of Kandy – spend time exploring Sri Lanka’s historic hill capital, discovering its sacred sites, local streets, markets and traditions before continuing deeper into the central highlands.",
+        "Travel through Sri Lanka’s breathtaking hill country – experience the cool mountain atmosphere of Nuwara Eliya and take a memorable train journey through misty valleys, waterfalls and endless green tea estates.",
+        "Hike through the Lipton tea region – walk among rolling tea estates, mountain villages and working tea communities, combining beautiful highland scenery with a closer look at the people and culture behind Ceylon tea.",
+        "Finish your adventure where the hills meet the waves – leave the cool highlands behind and journey towards Sri Lanka’s tropical coast, with time to enjoy pristine beaches, swim in the Indian Ocean, try beach adventures and slow down after days of exploration."
+      ],
+      "inclusions": {
+        "destinations": "Sri Lanka",
+        "meals": "15 Breakfast, 1 Lunch, 2 dinners",
+        "transport": "Airconditioned Car / Van / Coach",
+        "accommodation": "Hotels - 13, Glamping - 2 ",
+        "includedActivities": [
+          "Village tour and Local Lunch at Sigiriya",
+          "Sunset Hike to Pidurangala Rock",
+          "Sunrise Hike to Sigiriya Rock and ancient city",
+          "Visit Riverston and Pitawala pathana (grassland)",
+          "Hike in  Knuckles Rain forest",
+          "Kandy City Tour",
+          "Visit Temple of the Sacred tooth",
+          "Visit Nuwara Eliya City and short hike to view point",
+          "Train ride to Haputale",
+          "Lipton seat Tuk Tuk tour",
+          "Tea estate Hike",
+          "Beach Holidays at Hiriketiya and Mirissa",
+          "Visit Galle Fort",
+          "Colombo City Tour"
+        ],
+        "optionalActivities": [
+          "Kandy Cultural Dance - 10USD per person",
+          "Safari at Yala National Park - total cost -approximately 75 USD per person including tickets and jeep.  (price will be changed based on number of pax in the jeep- maximum 6)",
+          "surfing lessons at Weligama / Hiriketiya",
+          "Whale watching at Mirissa- Seasonal - Best period - December to Aprill"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "This is an active adventure, not a conventional sightseeing tour. You’ll explore Sri Lanka on foot as well as by road and rail, with hikes at Sigiriya, through the Knuckles Mountain Range and across tea estates in the Lipton tea region. Expect a mixture of climbs, descents, uneven trails, forest paths, rocks, mud and occasionally slippery ground.",
+          "Be prepared for changing tropical weather. Sri Lanka’s mountains can be cool, misty and wet, while the lowlands and coast can be hot and humid. Rain is possible even when the day begins with sunshine, so good walking shoes, light rain protection and suitable hiking clothing are important.",
+          "Days 3–10 take you deep into the mountains. Some journeys follow narrow, winding hill-country roads and travel can take longer than the distance might suggest. If you are prone to motion sickness, we recommend bringing your usual medication and preparing for several days of winding mountain travel.",
+          "Getting close to nature means sharing it with wildlife. During hikes and your glamping experience, expect the natural sounds of insects, birds and other wildlife, particularly at night. Leeches can also be encountered on wet forest and mountain trails, especially after rain, so your guide will advise you on suitable protection.",
+          "Remote travel comes with a more local experience. In mountain villages and remote stays, international-style food may not always be available. Meals may be simpler and more locally inspired—an opportunity to experience Sri Lankan flavours and the everyday food of the regions you travel through.",
+          "Respectful clothing is required at temples. Shoulders and knees should be covered when visiting Buddhist and other religious sites, and shoes and hats need to be removed at certain sacred places. Carrying a light cover-up or suitable clothing in your daypack is recommended."
+        ],
+        "visas": [
+          "Not Relevent. Please follow ETA Sri Lanka for more information. https://eta.gov.lk/slvisa/visainfo/center.jsp?locale=fr_FR"
+        ],
+        "accommodation": [
+          "Hotels (13 nights), Glamping Experience (2 nights)",
+          "OCCASIONAL ALTERNATIVE ACCOMMODATION",
+          "The style of accommodation indicated in the Itinerary is a guideline. On rare occasions, alternative arrangements may need to be made due to the lack of availability of rooms in our usual accommodation. A similar standard of accommodation will be used in these instances.",
+          "TWIN SHARE",
+          "Accommodation on this trip is on a twin share basis, unless otherwise stated in the Itinerary. There may be times when facilities are shared, rather than ensuite, which will also be mentioned in the Itinerary if applicable. But there is an option for single supplements. please contact us for more infomration and charges."
+        ],
+        "joiningPoint": [
+          "Negombo"
+        ]
+      },
+      "itinerary": [
+        {
+          "title": "Day 1 : Welcome Meeting in Negombo",
+          "desc": "Upon arrival in Negombo, guests are invited to check in to their hotel, with check-in available from 1:30 PM onwards. In the evening, a welcome meeting is scheduled for 5:00 PM at the hotel, where guests will meet their tour leader and fellow travelers. During this meeting, the tour plan will be outlined, providing an overview of the upcoming itinerary. Following the meeting, guests have the option to join a welcome dinner, featuring Negombo's famous seafood cuisine. This provides an opportunity to immerse in the coastal atmosphere and enjoy delicious local flavors.\n\nNote - Your Arrivals transfer from Bandaranayake International Airport to Negombo is included. Please contact us for more information"
+        },
+        {
+          "title": "Day 2 : Negombo to Habarana",
+          "desc": "Depart from Negombo after breakfast for Habarana. Upon arrival, immerse in local culture with a village tour, offering insights into traditional Sri Lankan life. Enjoy an authentic Sri Lankan rice and curry meal as part of the experience. Later, embark on a captivating evening hike to Pidurangala Rock for panoramic sunset views of Sigiriya. Return to your accommodation in Habarana for a relaxing evening, reflecting on the day's memorable experiences"
+        },
+        {
+          "title": "Day 3 : Habarana to Riverston",
+          "desc": "On Day 3, guests staying in Habarana can opt for a sunrise hike to Lion's Rock before breakfast. Afterward, they depart for Riverston, stopping to visit the Pitawala pathana grass land.  en route. Nestled amidst the scenic mountains of Sri Lanka's hill country, Riverston offers unparalleled views of lush greenery, majestic peaks, and abundant biodiversity. Here, guests can immerse themselves in the tranquility of nature, marvel at the stunning landscapes, and experience the serenity of this captivating destination. After a day of exploration, retreat to a cozy camp nestled amidst the mountains, where you can unwind by a campfire under the starlit sky and indulge in a rustic outdoor experience."
+        },
+        {
+          "title": "Day 4 : Day 4 – Knuckles",
+          "desc": "On Day 4, embark on a thrilling hiking adventure at the Knuckles Mountain Range. Explore the rugged terrain, dense forests, and cascading waterfalls as you traverse the scenic trails of this UNESCO World Heritage Site. Immerse yourself in the breathtaking beauty of the natural surroundings, with opportunities to spot diverse wildlife and endemic flora along the way. hike distance - 14km"
+        },
+        {
+          "title": "Day 5 : Knuckles to Kandy",
+          "desc": "On Day 5, depart from the Knuckles Mountain Range and head towards Kandy. En route, visit the stunning Babarakiri Ella waterfall, where you can take in the beauty of the cascading waters surrounded by lush greenery. Continue your journey to Kandy, a city rich in cultural heritage and historical significance. Upon arrival, check into your accommodation and spend the evening at leisure."
+        },
+        {
+          "title": "Day 6 : Kandy",
+          "desc": "Spend a relaxed morning in Kandy, with optional visits to the city center. Kandy, the final kingdom of the Sinhalese, is renowned for its rich history and vibrant local craftsmanship. This is an ideal place to shop for souvenirs, including traditional jewelry, gems, wooden crafts, and textiles such as batik. In the evening, visit the Temple of the Sacred Tooth Relic of Buddha, a significant cultural and religious site. You also have the option to attend a captivating Kandyan dance show, showcasing traditional Sri Lankan music and dance."
+        },
+        {
+          "title": "Day 7 : Kandy to Nuwara Eliya",
+          "desc": "Drive to the heart of the hill country, heading from Kandy to Nuwara Eliya. En route, explore the lush tea gardens and learn about the tea-making process. Your journey will also take you past more than four stunning waterfalls, offering plenty of opportunities to stop and admire these natural wonders. Upon arrival in Nuwara Eliya, soak in the cool, refreshing climate and the picturesque scenery of this charming hill station. Also there is an option to do a little hike to the viewpoint of the City, plan it based on the weather."
+        },
+        {
+          "title": "Day 8 : Nuwara Eliya to Haputale",
+          "desc": "Take a scenic train ride from Nuwara Eliya to Haputale, passing misty mountains, tea plantations and charming hill-country villages. Arrive in peaceful Haputale, a ridge-top town known for its cool climate, sweeping views and tea heritage. Enjoy the evening at leisure."
+        },
+        {
+          "title": "Day 9 : Hiking at Haputale",
+          "desc": "Start the day with a scenic tuk-tuk ride to Lipton’s Seat, a famous viewpoint overlooking the surrounding tea region. From here, begin a 13 km hike through rolling tea plantations, local villages and beautiful mountain landscapes, experiencing the quieter side of Haputale’s tea country."
+        },
+        {
+          "title": "Day 10 : Haputale to Hiriketiya",
+          "desc": "Depart from Haputale and head towards Hiriketiya, a coastal paradise. En route, visit the iconic Nine Arches Bridge, a marvel of colonial engineering set amidst lush greenery. Continue your journey with a stop at Ravana Falls, a stunning waterfall cascading down rugged cliffs. You also have the option to embark on a safari at Yala National Park, renowned for its diverse wildlife, including leopards, elephants, and a variety of bird species. After the safari, proceed to Hiriketiya and check into your accommodation, ready to relax by the beach"
+        },
+        {
+          "title": "Day 11 : Beach Day at Hiriketiya",
+          "desc": "Spend a relaxing day at Hiriketiya, enjoying the pristine beach and crystal-clear waters. This coastal haven is perfect for swimming, surfing, or simply lounging on the soft sands. Explore the local cafes and restaurants, savoring fresh seafood and tropical delights. Unwind and soak up the sun, relishing the tranquil ambiance and natural beauty of Hiriketiya."
+        },
+        {
+          "title": "Day 12 : Hiriketiya to Mirissa",
+          "desc": "Depart from Hiriketiya and travel to the picturesque coastal town of Mirissa. Upon arrival, check into your accommodation and spend the rest of the day exploring this vibrant destination. Relax on the beautiful beaches, take a dip in the turquoise waters, or explore the local shops and cafes. Mirissa is known for its laid-back atmosphere and stunning coastal scenery, making it an ideal spot to unwind and enjoy the tropical surroundings. Also try optonal beach walk to coconut tree hill and parrot rock at sunset"
+        },
+        {
+          "title": "Day 13 : Relaxation Day in Mirissa",
+          "desc": "Savor a leisurely day in Mirissa, embracing the tranquil ambiance and scenic beauty of this coastal paradise. Take the opportunity to unwind on the pristine beaches, soaking up the sun and listening to the gentle waves. For those seeking adventure, there's the option to visit Coconut Tree Hill and Parrot Rock, iconic viewpoints offering panoramic vistas of the coastline and surrounding landscapes. \nAdditionally, depending on the season, guests can opt for an unforgettable whale watching excursion, marveling at the majestic creatures in their natural habitat. Whether you choose to explore or simply lounge by the sea, let this day be a rejuvenating experience amidst the natural splendor of Mirissa."
+        },
+        {
+          "title": "Day 14 : Galle and Colombo",
+          "desc": "Start early from Mirissa and travel to Colombo, stopping at the UNESCO-listed Galle Fort, where Portuguese, Dutch and British influences blend with local Sri Lankan architecture and traditions. Continue to Colombo for a city tour, drive past key landmarks and take a short walk through lively Pettah Market. In the evening, gather for a special farewell dinner—a chance to share favourite moments, celebrate new friendships and toast to an unforgettable journey through Sri Lanka."
+        },
+        {
+          "title": "Day 15 : Departure",
+          "desc": "After breakfast, your journey through Sri Lanka comes to an end. Airport transfers from Colombo to Bandaranaike International Airport are included—please coordinate your departure with your Tour Leader. Say farewell to your fellow travellers, the friendships made along the way and the island that has been your home for the past two weeks. Leave Sri Lanka with a collection of unforgettable moments, shared stories and memories that will stay with you long after the journey ends."
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "title": "Explore Ella in Deep | Hidden Gems & Local Experiences",
+      "slug": "explore-ella-in-deep-hidden-gems-local-experiences",
+      "price": 70,
+      "duration": "9 hours",
+      "route": "ella city in and around",
+      "routeImage": "/images/experiences/ellafulldaymap.png",
+      "image": "/images/experiences/ellafullday.png",
+      "imageAlt": "Explore Ella in Deep tour with local guide in Ella, Sri Lanka",
+      "gallery": [],
+      "description": "This is not just a sightseeing tour—it's an opportunity to understand the soul of Ella.\n\nJoin us, for an immersive full-day journey through the mountains, tea country, culture, and hidden corners that make Ella truly special. Along the way, I'll share stories and insights about Sri Lanka's tea heritage, local traditions, ecology, and daily life, helping you experience Ella beyond the typical tourist trail.\n\nWe'll begin the day with a peaceful sunrise hike and breath-taking mountain scenery before exploring tea plantations where you'll learn about the history, cultivation, and unique characteristics that make Ceylon Tea famous around the world. Rather than simply stopping for photos, we'll discover how tea shapes the landscape, culture, and lives of the people of the hill country.\n\nThroughout the day, we'll visit a combination of iconic landmarks and lesser-known places that many visitors miss. Depending on the season and conditions, you may discover hidden viewpoints, natural pools, village surroundings, temples, and beautiful landscapes while hearing stories that bring these places to life. We'll also enjoy authentic Sri Lankan flavors, local snacks, and moments that allow you to connect with the culture and rhythm of life in the hills.\n\nThis experience is perfect for curious travelers who want more than a checklist of attractions. Whether you love nature, photography, culture, tea, or simply meaningful travel experiences, this journey is designed to help you see Ella—and understand it.\n",
+      "seo": {
+        "metaTitle": "Explore Ella in Deep | Hidden Gems & Local Experiences",
+        "metaDescription": "Explore Ella in depth with a local guide—hike hidden trails, discover waterfalls, tea plantations, villages, temples, and the iconic Nine Arches Bridge."
+      },
+      "whyLove": [
+        "Go beyond the tourist trail",
+        "Explore with a licensed local guide",
+        "Hidden waterfalls & nature",
+        "Experience real village life'",
+        "Culture beyond the landmarks",
+        "See Ella from different perspectives"
+      ],
+      "inclusions": {
+        "destinations": "Ella , Sri Lanka",
+        "meals": "Snacks and Tea, Local Lunch, food Tastings",
+        "transport": "Mini Car/ Van",
+        "accommodation": "not applied. but we can arrange optionaly",
+        "includedActivities": [
+          "Sunrise Hike to Little Adam’s Peak: Begin your day with a breathtaking sunrise view from Little Adam’s Peak, offering panoramic vistas of the surrounding landscapes.",
+          "Nature Walk: Engage in a guided walk to learn about the region's diverse flora and fauna, accompanied by storytelling that brings the environment to life.",
+          "Tea Plantation Visit: Discover the process of Ceylon tea production and understand the unique characteristics of Uva teas during a visit to a local tea plantation.",
+          "Visit Nine Arches Bridge: Visit the iconic colonial-era Nine Arches Bridge, a marvel of engineering and a popular photo spot.",
+          "Airbnb",
+          "Village Temple Exploration: Delve into Buddhist philosophy and Sri Lankan culture with a visit to a serene village temple.",
+          "Airbnb",
+          "Short Train Ride: Experience a 15-minute train journey, offering scenic views and the chance to ride over the Nine Arches Bridge.",
+          "Natural Pools: Relax and unwind in tranquil natural pools, surrounded by lush greenery.",
+          "Local Lunch and Street Food Tastings: Savor the authentic flavors of Ella with a traditional local lunch and samples of various street foods and fruits."
+        ],
+        "optionalActivities": [
+          "Tea Factory Visit -10 USD per person",
+          "Tea Tasting Session- 5 USD per person"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Physical Level: 2/5",
+          "Easy-to-moderate walking",
+          "walk in uneven paths",
+          "Explore nature, villages and tea plantations",
+          "Perfect for slow travelers",
+          "More than just sightseeing",
+          "Take time to explore Ella in depth"
+        ],
+        "visas": [
+          "N/R"
+        ],
+        "accommodation": [
+          "N/R"
+        ],
+        "joiningPoint": [
+          "Travelling Thrills Ella Visitor Center, Railway Station Road, Ella",
+          "contact us for hotel pickups- we will pick you if you stay 2km from the city"
+        ]
+      },
+      "itinerary": []
+    },
+    {
+      "title": "Art of Ceylon Tea – a technical tea tour",
+      "slug": "art-of-ceylon-tea-a-technical-tea-tour",
+      "price": 30,
+      "duration": "3 hours",
+      "route": "Ella",
+      "routeImage": "/images/experiences/tea. map.png",
+      "image": "/images/experiences/teatourmain.png",
+      "imageAlt": "Tea plantation and technical tea tour experience in Sri Lanka",
+      "gallery": [],
+      "description": "The “Tea Plantation and Factory Tour – Art of Eylon Tea” in Ella, Sri Lanka, offers a technically rich and immersive experience into the world of Ceylon tea production. Unlike conventional marketing-driven tours, this experience delves deep into the scientific and artisanal aspects of tea cultivation and processing.\n\nLed by seasoned industry experts, the tour provides comprehensive insights into the entire tea production process. Participants explore plant biology, agronomy, and the economics of tea production, gaining a nuanced understanding of how factors like leaf grade, oxidation, and terroir influence flavor and quality. This approach sets it apart from more superficial, sales-oriented factory visits.\n\n",
+      "seo": {
+        "metaTitle": "Art of Ceylon Tea | Technical Tea Tour in Sri Lanka",
+        "metaDescription": "Discover the art and science of Ceylon tea on a technical tea tour in ella Sri Lanka. Visit a tea plantation and factory, learn tea processing, and enjoy a guided tea tasting"
+      },
+      "whyLove": [
+        "Go beyond the usual tea tour — discover the story behind every cup.",
+        "Explore a working tea plantation — learn how Ceylon tea is grown and harvested, with beautiful photo opportunities among the tea fields.",
+        "Visit a real tea factory — follow the journey from fresh leaf to finished tea.",
+        "Discover the science behind Ceylon tea — understand cultivation, processing, quality and flavour.",
+        "Learn from genuine expertise — explore tea with Hashan (and the Team), a National Tourist Guide Lecturer with specialized knowledge of tea cultivation, science and processing."
+      ],
+      "inclusions": {
+        "destinations": "Ella",
+        "meals": "Tea Tastings",
+        "transport": "MIni Car/ Van ",
+        "accommodation": "Not applied",
+        "includedActivities": [
+          "Tea Plantation Walk: Visit a well maintained tea field closer to Ella. Learn different agronomy practices in tea fields. Engage in hands-on tea plucking alongside experienced local pickers, learning the precise techniques involved in selecting quality leaves.",
+          "Factory Tour: Witness the transformation of freshly plucked leaves through stages like withering, rolling, fermenting, drying, and sorting. The tour emphasizes the science and art behind different steps of tea manufacturing process.",
+          "Tea Tasting Session: Sample a variety of teas, including black, green, and specialty blends, while learning about their distinct flavor profiles and the factors that contribute to their uniqueness. You will learn how to find good teas based on taste.",
+          "Expert Commentary: provide in-depth explanations of each step, offering insights into the science and craftsmanship behind tea production."
+        ],
+        "optionalActivities": [
+          "Tea village walk - on request"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Easy physical level — suitable for most travelers with a basic level of fitness.",
+          "Expect some walking — parts of the tea plantation may involve uneven or natural ground.",
+          "A working environment — tea factories can occasionally be dusty and noisy.",
+          "More than a photo stop — come for the beautiful landscapes, but stay for the stories, knowledge, and deeper understanding of Ceylon tea.",
+          "Curious minds will love it — ideal if you want to understand what really happens from tea leaf to cup."
+        ],
+        "visas": [
+          "Not relevent"
+        ],
+        "accommodation": [
+          "Not applied"
+        ],
+        "joiningPoint": [
+          "Travelling Thrills Ella Visitor Center, Railway Station Road, Ella",
+          "https://share.google/We9LsGgTnA6Ih5e5z"
+        ]
+      },
+      "itinerary": []
+    },
+    {
+      "title": "Lipton seat and Tea village hike",
+      "slug": "lipton-seat-and-tea-village-hike",
+      "price": 60,
+      "duration": "9 hours",
+      "route": "Ella - Haputale",
+      "routeImage": "/images/experiences/lipton hike map.png",
+      "image": "/images/experiences/lipton seat and tea village main.png",
+      "imageAlt": "Hikers exploring tea plantations and traditional tea villages near Lipton’s Seat, Haputale",
+      "gallery": [],
+      "description": "Begin your adventure from City A with a scenic drive into the tea estates which produced the world famous Lipton Teas. Discover one of Sri Lanka’s most iconic viewpoints—Lipton’s Seat, where legendary tea planter Sir Thomas Lipton once stood to survey his vast tea empire. Perched high above the lush hills of Haputale, this panoramic spot offers breathtaking views of emerald-green tea estates, rolling mountains, and distant valleys stretching as far as the southern coast on a clear day. \n\nTravel through rolling hills and misty plantations until you reach the trailhead, where your guided hike begins. Trek 8.5km through breathtaking tea gardens, learn about the art of tea cultivation, and hear fascinating stories behind one of the world’s most beloved beverages. \nAs you make your way to a remote tea estate community village, immerse yourself in the daily lives, traditions, and culture of the local estate workers. Gain a deeper understanding of their way of life and the heritage that has shaped this region for generations. \n\nThe journey culminates in a warm and welcoming home-cooked lunch at a local estate home—a true taste of hospitality in the highlands. This hike offers not just natural beauty, but a meaningful cultural connection in the heart of tea country.\n",
+      "seo": {
+        "metaTitle": "Lipton’s Seat & Tea Village Hike | Haputale, Sri Lanka",
+        "metaDescription": "Follow the legacy of Sir Thomas Lipton, visit iconic Lipton’s Seat, and hike through tea villages to discover plantations, local life, and Ceylon tea culture."
+      },
+      "whyLove": [
+        "Walk in Lipton’s Footsteps – stand at legendary Lipton’s Seat and hear the stories of the man who helped take Ceylon tea to the world.",
+        "Walk Where Tea Life Happens – follow quiet trails through working tea estates and villages, far beyond the usual tourist stops.",
+        "Meet the People Behind Your Tea – get closer to the communities, daily routines, and human stories behind every cup.",
+        "See Tea Country Through Local Eyes – hike with an experienced licensed guide who connects the landscape with its history, culture, and untold stories."
+      ],
+      "inclusions": {
+        "destinations": "Ella and Haputale",
+        "meals": "local ho,e cooked lunch",
         "transport": "",
         "accommodation": "",
         "includedActivities": [
-          "•\tAccommodation at 3 star, boutique and heritage type hotels",
-          "•\tEntrance tickets to included sites (Lions Rock, Temple of the tooth, Cave temple, Polonnaruwa)",
-          "•\tVillage tour",
-          "•\tHigh tea at Grand Hotel Nuwaraeliya",
-          "•\tElephant Safari at Habarana – all related costs included for 2.5 - 3-hour safari",
-          "•\tAir-conditioned Van for entire tour",
-          "•\tTrain tickets from Ambewela to Ella (We will try our best to reserve seats. But we can’t assure due to high demand in the peak season)",
-          "•\tAirport Pickup and Drop",
-          "•\tService of Licensed Tour Guide"
+          "visit to Lipton's own tea factory and experience tea making process",
+          "visit Liptons seat view point",
+          "Hike Through Local Tea Village -8.5km hike",
+          "home cooked lunch at a local house or picnic lunch"
         ],
-        "optionalActivities": []
+        "optionalActivities": [
+          "N/A"
+        ]
       },
       "beforeYouBook": {
-        "rightForYou": [],
-        "visas": [],
-        "accommodation": [],
-        "joiningPoint": []
+        "rightForYou": [
+          "Physical Level: 3/5 – a moderately active experience suitable for travelers comfortable with hiking.",
+          "Walk Through Working Tea Estates – expect uneven ground, narrow trails, slopes, and natural pathways.",
+          "More Than a Viewpoint Visit – ideal if you want to explore beyond Lipton’s Seat and experience the life and landscapes of tea country.",
+          "Made for Curious Travelers – perfect for those interested in hiking, local communities, Ceylon tea, history, and authentic off-the-beaten-path experiences."
+        ],
+        "visas": [
+          "Not relevent"
+        ],
+        "accommodation": [
+          "Not included"
+        ],
+        "joiningPoint": [
+          "We pick you from your hotel"
+        ]
+      },
+      "itinerary": []
+    },
+    {
+      "title": "Hidden Waterfall Hunting",
+      "slug": "hidden-waterfall-hunting",
+      "price": 70,
+      "duration": "10 hours",
+      "route": "Ella - Bandarawela- Kalupahana - Wellawaya - Ella",
+      "routeImage": "/images/experiences/waterfall map.png",
+      "image": "/images/experiences/waterfall hunt.png",
+      "imageAlt": "Ella waterfall tour exploring hidden waterfalls and natural swimming pools in Sri Lanka",
+      "gallery": [],
+      "description": "Embark on an unforgettable 10-hour journey through the breathtaking highlands of Uva, starting from Ella, Bandarawela, or Haputale. This immersive waterfall tour takes you far beyond the usual sightseeing experience, as you discover seven stunning waterfalls, including Sri Lanka’s first and second tallest falls, hidden deep within the region’s lush mountain landscapes.\n\nTravel through scenic mountain villages, hike through misty forests, and uncover secluded cascades tucked away in nature. Along the way, enjoy refreshing swims and river bathing in pristine natural pools—perfect for cooling off amidst the serene beauty of the hills.\nBut this tour is more than just a chase for waterfalls. You’ll connect with local communities, explore their traditional ways of life, and experience their culture and customs firsthand. Share authentic home-cooked meals prepared by villagers, and gain insights into a way of life shaped by the rhythm of nature.\n\nLed by licensed expert guides, this is a journey that blends adventure, culture, and natural beauty, offering a deeper connection to Sri Lanka’s heartland. Discover the hidden gems of Uva—and leave with memories that go far beyond the falls.\n\ninclusions\n\n•\tTransportation from Ella / Bandarawela/ Haputale\n•\tLocal lunch, Tea and traditional snacks included\n•\tHosted by Licenced guide\n•\tEntrance fees included\n•\tLocal lunch, Tea and traditional snacks\n•\tWater included\n",
+      "seo": {
+        "metaTitle": "Waterfall Hunting Tour from Ella | Hidden Falls & Natural Pools",
+        "metaDescription": "Go waterfall hunting from Ella with licensed guides. Explore 7 waterfalls, including Sri Lanka’s tallest and second tallest, plus hidden falls and natural pools."
+      },
+      "whyLove": [
+        "Chase 7 Incredible Waterfalls – from Sri Lanka’s tallest and second tallest waterfalls to hidden cascades tucked away from the crowds.",
+        "Swim Where Nature Invites You – cool off in natural pools and enjoy refreshing moments surrounded by wild scenery.",
+        "Go Beyond the Usual Ella Experience – leave the busy tourist trail behind and discover waterfalls, forest paths, and landscapes many visitors miss.",
+        "Explore with a Licensed Local Guide – enjoy the adventure with local knowledge, stories, and a deeper connection to the places you visit."
+      ],
+      "inclusions": {
+        "destinations": "Ella, Haputale, Kalupahana, Wellawaya",
+        "meals": "Local lunch cooked by local family, Water bottles, Snacks and fruits",
+        "transport": "Car/ Van",
+        "accommodation": "Not included",
+        "includedActivities": [
+          "Visit Babarakanda Falls - tallest waterfall in Sri Lanka",
+          "Visit Lanka falls",
+          "Visit Diyaluma Falls - Second Tallest waterfall in Sri Lanka",
+          "Guided hike to Upper diyaluma cascades",
+          "Visit Ravana Falls",
+          "Hike to 3 more hidden waterfalls",
+          "Home cooked village lunch"
+        ],
+        "optionalActivities": [
+          "Not included. But write us , we will tailor the tour for you. Ex- Accomodation"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Physical Level: 3/5 – a moderately active day with walking and short hikes to reach some waterfalls.",
+          "Expect Wild & Uneven Trails – paths can be rocky, muddy, slippery, or steep, especially around hidden waterfalls.",
+          "Be Ready to Get Wet – perfect if you enjoy natural pools, river bathing, and getting close to the waterfalls.",
+          "Made for Adventure Seekers – ideal if you prefer exploring hidden places and wild landscapes over a typical sightseeing tour."
+        ],
+        "visas": [
+          "Not relevent"
+        ],
+        "accommodation": [
+          "Not included. But we can tailor the tour and provide you accomodation at these scenic villages"
+        ],
+        "joiningPoint": [
+          "We pick you from your hotel. You should stay with in 2-3 km from ella, haputale or bandarawela"
+        ]
+      },
+      "itinerary": []
+    },
+    {
+      "title": "Horton Plains and Worlds End Hike",
+      "slug": "horton-plains-and-worlds-end-hike",
+      "price": 100,
+      "duration": "11 hours",
+      "route": "Ella - Horton Plains - Ella",
+      "routeImage": "/images/experiences/ellahortonplains map.png",
+      "image": "/images/experiences/horton plains hike.png",
+      "imageAlt": "Horton Plains and World’s End guided hiking tour in Sri Lanka",
+      "gallery": [],
+      "description": "Discover the mystical beauty of Horton Plains National Park, a unique and ecologically rich highland plateau nestled in Sri Lanka’s central mountains. Recognized as a UNESCO World Heritage Site, Horton Plains is home to cloud forests, montane grasslands, rare wildlife, and endemic flora, making it one of the most biodiverse regions in the country.\n\n At the heart of this park lies the iconic World’s End, a dramatic 870-meter cliff drop offering awe-inspiring views that stretch all the way to the southern coast on a clear day. A favorite among nature lovers and trekkers, this hike is more than just a walk—it’s a journey through one of Sri Lanka’s most treasured natural landscapes.\n\nAt Travelling Thrills Ella, we offer guided hiking package to Horton Plains and World’s End, starting from Ella, Bandarawela, or Haputale, ensuring a smooth and scenic journey to the trailhead. Our hikes are led by knowledgeable, licensed guides with expertise in the park’s biodiversity, geology, and history, offering an immersive experience far beyond a typical trail walk. This 9.5 km circular hike typically takes 3 to 4 hours to complete and is considered moderate in difficulty. \n\nEnjoy a wholesome day with included snacks and a delicious local meal, surrounded by misty plains, crystal-clear streams, and vibrant wildlife.\n\nPackage \n•\tRound-trip transport from Ella, Bandarawela, or Haputale\n•\tEntry tickets to Horton Plains National Park\n•\tGuided hike to World’s End and Baker’s Falls\n•\tSnacks and bottled water\n•\tAuthentic local lunch\n\n",
+      "seo": {
+        "metaTitle": "Horton Plains & World’s End Hike | Guided Nature Tour",
+        "metaDescription": "Hike through Horton Plains with a licensed guide to World’s End and Baker’s Falls, exploring cloud forests, grasslands, wildlife, and unique highland biodiversity."
+      },
+      "whyLove": [
+        "Stand at the Edge of World’s End – experience the dramatic escarpment and sweeping views from one of Sri Lanka’s most iconic natural landmarks.",
+        "Walk Through a World Above the Clouds – hike across misty grasslands, cloud forests, streams, and changing highland landscapes.",
+        "Discover the Wild Side of the Highlands – look beyond the scenery and uncover endemic plants, wildlife, ecosystems, and the stories of this unique landscape.",
+        "Explore with a Knowledgeable Licensed Guide – turn your hike into a deeper nature experience with insights into biodiversity, conservation, and the hidden details you might otherwise walk past"
+      ],
+      "inclusions": {
+        "destinations": "Horton Plains National Park",
+        "meals": "Lunch is included- Sandwiches/ Gluten free/ Rice curry options",
+        "transport": "by Car or van",
+        "accommodation": "Not included",
+        "includedActivities": [
+          "Guided hike to World’s End and Baker’s Falls - Entrance tickets included"
+        ],
+        "optionalActivities": [
+          "Nuwaraeliya City Tour and Option for high tea at grand hotel Nuwara Eliya - contat us for more information"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Physical Level: 3/5 – a moderate hike requiring a reasonable level of fitness and comfortable walking for several hours.",
+          "Expect Natural & Uneven Trails – the route includes rocky sections, slopes, grassland paths, and potentially wet or muddy ground.",
+          "Be Ready for Highland Weather – conditions can shift from sunshine to mist, wind, rain, and cooler temperatures surprisingly quickly.",
+          "Perfect for Nature-Curious Travelers – especially rewarding if you enjoy hiking, landscapes, wildlife, biodiversity, photography, and learning about the environment rather than simply visiting a viewpoint."
+        ],
+        "visas": [
+          "Not Relevent"
+        ],
+        "accommodation": [
+          "Not Included - but we can customize the tour for you and we can add accomodation closer to horton plains. Write us for more information"
+        ],
+        "joiningPoint": [
+          "We do hotel pickup in and around ella (2km distance) , bandarawela and Haputale"
+        ]
+      },
+      "itinerary": []
+    },
+    {
+      "title": "Hiking at Pekoe Trail",
+      "slug": "hiking-at-pekoe-trail",
+      "price": 40,
+      "duration": "",
+      "route": "Haputale - Bandarawela - Ella - Hali ela- Etampitiya",
+      "routeImage": "/images/experiences/pekoetrailmap.png",
+      "image": "/images/experiences/pekoe trail.png",
+      "imageAlt": "Guided Pekoe Trail hike through tea estates and mountain villages in Sri Lanka",
+      "gallery": [],
+      "description": "The Pekoe Trail is Sri Lanka’s premier long-distance hiking route—a 300+ kilometer trail winding through the misty mountains, lush tea plantations, and remote villages of the island’s Central Highlands. Designed to showcase the region’s stunning biodiversity and rich cultural tapestry, the trail is divided into 22 scenic stages, offering hikers an unforgettable journey through some of the most beautiful and lesser-known parts of Sri Lanka.\nAt Travelling Thrills Pvt. Ltd., we specialize in guided hiking tours along Stages 13 to 18 of the Pekoe Trail, covering some of the most dramatic and culturally rich sections of the route. Every hike is led by a licensed, experienced guide who ensures your safety while sharing deep local knowledge and stories that bring the trail to life.\n\nBut what we offer is more than just a hike—it's a wholesome experience that blends adventure, nature, and culture. Along the way, you'll walk through tea estates, cloud forests, and remote mountain villages, immersing yourself in the way of life that defines the Sri Lankan hill country. You’ll also enjoy authentic food experiences, served by our warm and welcoming village hosts—a chance to connect with local communities and savour traditional meals prepared with love.\nJoin us for a journey that’s not only about where you walk, but how deeply you connect—with the land, the people, and yourself. Let Travelling Thrills Ella turn your Pekoe Trail hike into a truly meaningful adventure.\n",
+      "seo": {
+        "metaTitle": "Pekoe Trail Guided Hikes | Stages 13–18 Sri Lanka",
+        "metaDescription": "Hike Pekoe Trail Stages 13–18 with licensed local guides. Explore tea estates, mountain villages, hidden trails and the stories of Sri Lanka’s hill country."
+      },
+      "whyLove": [
+        "Choose Your Trail, Find Your Story – explore Stages 13–18 individually and discover a different side of Sri Lanka’s hill country with every hike.",
+        "Walk Through the Heart of Tea Country – follow trails through working tea estates, mountain villages, forests and changing highland landscapes.",
+        "Meet the Life Along the Trail – go beyond the scenery and discover the communities, livelihoods, tea culture and everyday stories that make these landscapes alive.",
+        "See the Trail Through Local Eyes – hike with experienced licensed guides who add local knowledge, history, nature and cultural interpretation to every step."
+      ],
+      "inclusions": {
+        "destinations": "Haputale - Bandarawela - Ella - Hali ela- Etampitiya",
+        "meals": "Snacks and Tea",
+        "transport": "Car/ Van",
+        "accommodation": "Not Included ",
+        "includedActivities": [
+          "Guided Hiking at Pekoe Trail Stages 13-18"
+        ],
+        "optionalActivities": [
+          "Hiking at Horton Plains National Park"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Physical Level: Varies by Stage – Stages 13–18 differ in distance, elevation and difficulty, so we can help you select a hike that suits your fitness and interests.",
+          "Expect Real Hiking Trails – depending on the stage, you may encounter uneven ground, steep sections, estate roads, forest paths, mud and slippery surfaces.",
+          "Be Ready for Changing Hill-Country Weather – sunshine, mist, rain and cooler conditions can all be part of the experience.",
+          "Perfect for Travelers Who Want to Go Deeper – ideal if you enjoy hiking, tea landscapes, local communities, nature and exploring Sri Lanka beyond the usual sightseeing routes."
+        ],
+        "visas": [
+          "Not Included"
+        ],
+        "accommodation": [
+          "Accomodation is not included. But write us for more information. We can provide accomodation along the trail"
+        ],
+        "joiningPoint": [
+          "Travelling Thrills Ella Visitor Center, Railway Station Road, Ella",
+          "https://share.google/ZJsYFDQwUlPNeJ5UL"
+        ]
       },
       "itinerary": []
     }
   ],
-  "experiences": [],
-  "uniqueExperiences": []
+  "uniqueExperiences": [
+    {
+      "title": "Ella Cycling tour",
+      "slug": "ella-cycling-tour",
+      "price": 40,
+      "duration": "",
+      "route": "Ella - Passara Road",
+      "routeImage": "/images/unique/cyclingtourmap.png",
+      "image": "/images/unique/ellacycling.png",
+      "imageAlt": "Ella cycling tour with a local guide",
+      "gallery": [],
+      "description": "Experience breath-taking 22km bicycle ride (total elevation gain is 300m) through the stunning mountain village of Ella. This scenic route takes you past lush tea estates, charming and isolated tea-picking villages, and offers spectacular views of the famous Ella Gap. Immerse yourself in the tranquil beauty of the highlands as you experience the authentic way of life of the local community. Along the way, visit remote tea villages and take a refreshing dip in a secret natural pool tucked away in the hills. This unforgettable ride combines adventure, culture, and nature for an experience that truly captures the spirit of Ella.",
+      "seo": {
+        "metaTitle": "Ella Cycling Tour | Ride through Scenic Tea villages",
+        "metaDescription": "Cycle through Ella’s tea estates, quiet villages and scenic mountain landscapes with a local guide. Visit a waterfall. Experience Ella beyond the usual tourist trail."
+      },
+      "whyLove": [
+        "Scenic cycling through tea estates and mountain landscapes",
+        "Discover quiet village roads away from the tourist crowds",
+        "Meet local communities and experience everyday village life",
+        "Enjoy beautiful views of Ella Gap and the surrounding hills",
+        "Stop at hidden natural spots along the route",
+        "Take a refreshing swim in a beautiful natural pool",
+        "A relaxed way to explore Ella beyond sightseeing",
+        "Hosted by Travelling Thrills, with local knowledge and experience"
+      ],
+      "inclusions": {
+        "destinations": "Ella",
+        "meals": "Local Lunch, Tea , water bottles",
+        "transport": "Cycling",
+        "accommodation": "N/R",
+        "includedActivities": [
+          "22km Ride to a small natural pool (11km rie and return on same way)",
+          "Visit Secret waterfall and swim in natural pool",
+          "local culture exploration",
+          "Experience local foods"
+        ],
+        "optionalActivities": [
+          "11km ride"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Easy-to-moderate cycling (2/5-3/5)",
+          "Suitable for travelers with basic cycling experience",
+          "Elevation Gain is 300m for 22km",
+          "Not reccommend for kids under age 10"
+        ],
+        "visas": [
+          "N/A"
+        ],
+        "accommodation": [
+          "N/A but can be arranged"
+        ],
+        "joiningPoint": [
+          "Travelling Thrills Ella Visitor Center",
+          "Railway station Road",
+          "Ella"
+        ]
+      },
+      "itinerary": []
+    },
+    {
+      "title": "Paddy Cultural Tour",
+      "slug": "paddy-cultural-tour",
+      "price": 40,
+      "duration": "3 hours",
+      "route": "Ella Village",
+      "routeImage": "/images/unique/paddy tour.png",
+      "image": "/images/unique/paddy culture main.png",
+      "imageAlt": "Traditional paddy farming cultural tour with hands-on rice farming experience in Ella Sri Lanka",
+      "gallery": [],
+      "description": "Step into the heart of Sri Lanka’s rural life with a visit to a model organic rice farm, where age-old traditions of rice cultivation come alive. This immersive experience offers a hands-on journey through the complete rice farming process—from preparing the paddy fields to planting, harvesting, and threshing, using time-honored techniques passed down through generations.\n\nGuided by local farmers, you’ll not only learn about the agricultural practices but also discover the deep cultural and spiritual significance of rice in Sri Lankan life. Participate in seasonal farming activities, hear folk stories, and witness traditional tools and methods still in use today.\n\nVisit nearby natural pool and enjoy a river bathing. Enjoy Embula, a wholesome village meal prepared with fresh rice and local ingredients which prepares for farmers works in the field. Feel the strong connection between the land, the people, and their traditions. This tour is a meaningful exploration of sustainability, heritage, and the rhythm of rural living.\n",
+      "seo": {
+        "metaTitle": "Paddy Farming Cultural Tour in Ella | Hands-On Experience.",
+        "metaDescription": "Discover Sri Lanka’s paddy culture through farm visits, traditional farming practices, and hands-on experiences with local farmers."
+      },
+      "whyLove": [
+        "Hosted by Local Farmers – connect with local people and experience authentic rural life.",
+        "Hands-On Traditional Farming – step into the paddy fields and try traditional farming practices yourself.",
+        "Taste “Embula” – Traditional Farm Food – enjoy simple, authentic food traditionally prepared and enjoyed by farming communities.",
+        "Off the Beaten Path & Community-Focused – discover rural Sri Lanka with licensed guides while directly supporting local farming communities."
+      ],
+      "inclusions": {
+        "destinations": "Ella farm village ",
+        "meals": "Traditonal Farm meal - Embula",
+        "transport": "Tuk tuk / Mini car",
+        "accommodation": "Not included",
+        "includedActivities": [
+          "Visit isolated tradtional farming village of Ella",
+          "Farm walk",
+          "Seasonal Farming Activities",
+          "River bathing",
+          "Experience Embula- Traditonal Farm food"
+        ],
+        "optionalActivities": [
+          "Hotel Pickup"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Easy Physical Level – suitable for most travelers with a basic level of mobility.",
+          "Expect Uneven & Muddy Ground – paddy fields and farm paths can be wet, slippery, or muddy depending on the weather.",
+          "Be Ready to Get Your Hands Dirty – this is a hands-on experience, not just a sightseeing tour.",
+          "Come with Curiosity – ideal for travelers interested in local culture, agriculture, traditional knowledge, and rural life.",
+          "Simple & Authentic – expect genuine farm settings, local food, and everyday village life rather than a polished tourist attraction."
+        ],
+        "visas": [
+          "Not Relevent"
+        ],
+        "accommodation": [
+          "Not Relevent"
+        ],
+        "joiningPoint": [
+          "Travelling Thrills Ella - Visitor Center, Railway Station Road, Ella",
+          "https://share.google/DP3BSuVn6imcsnRCp"
+        ]
+      },
+      "itinerary": []
+    },
+    {
+      "title": "Foraging and Traditional Cooking",
+      "slug": "foraging-and-traditional-cooking",
+      "price": 60,
+      "duration": "5-6 hours",
+      "route": "Ella - Haputale",
+      "routeImage": "/images/unique/foragingtour map.png",
+      "image": "/images/unique/foraging tour.png",
+      "imageAlt": "Foraging and traditional Sri Lankan cooking experience in Ella and Haputale",
+      "gallery": [],
+      "description": "Step into the heart of Sri Lanka’s village life with our unique Foraging and Traditional Cooking Tour, hosted in the scenic highland villages of Ella and Haputale. This immersive experience begins with a guided walk through traditional village paths and local farms, where guests get hands-on insight into sustainable farming practices and daily rural life. Along the way, you’ll forage and hand-pick fresh vegetables and herbs directly from the fields—just as the locals do.\n\nAfter gathering your ingredients, you'll walk to a village host’s home, where you'll prepare an authentic Sri Lankan meal using traditional methods—wood-fired clay stoves, stone grinders, and age-old cooking techniques passed down through generations. This is not just a cooking class; it’s a cultural journey that introduces you to home-garden crops, foraging wisdom, and how locals live in harmony with nature.\n\nUnlike typical cookery experiences found in tourist cities, this tour offers a deeply personal and authentic connection to the land and its people—perfect for travelers seeking meaningful, off-the-beaten-path adventures.\nPackage Includes:\n•\tPick-up and drop-off from hotels in Ella, Bandarawela, or Haputale (Conditions apply)\n•\tGuided walk through traditional villages and farm site\n•\tForaging and harvesting seasonal vegetables with locals\n•\tTraditional Sri Lankan cooking session at a village home\n•\tFull meal (lunch or dinner depending on experience time)\n•\tSnacks and Ceylon tea\n",
+      "seo": {
+        "metaTitle": "Foraging & Traditional Cooking Experience | Ella & Haputale",
+        "metaDescription": "Forage fresh ingredients from local farms and home gardens in Ella or Haputale, cook with local hosts, and enjoy an authentic Sri Lankan farm-to-table meal."
+      },
+      "whyLove": [
+        "Pick What You’ll Cook – walk through local farms and home gardens, discovering and gathering fresh vegetables, herbs, and seasonal ingredients.",
+        "Cook With Locals, Not Just a Recipe – step into a local kitchen and learn traditional techniques, family recipes, and the little secrets behind Sri Lankan home cooking.",
+        "Taste the Real Farm-to-Table Experience – turn freshly picked ingredients into a traditional meal, then sit down and enjoy what you helped prepare.",
+        "Share More Than a Meal – connect with your local hosts, hear their stories, and experience everyday food culture beyond the usual tourist trail."
+      ],
+      "inclusions": {
+        "destinations": "Haputale , Ella, Bandarawela",
+        "meals": "Local Rice and Curry based lunch or dinner ",
+        "transport": "by Car/ Van",
+        "accommodation": "Not included",
+        "includedActivities": [
+          "Farm village walk and foraging -1-2km hike",
+          "Cooking with a local family",
+          "Lunch / Dinner"
+        ],
+        "optionalActivities": [
+          "Not included"
+        ]
+      },
+      "beforeYouBook": {
+        "rightForYou": [
+          "Physical Level: 1-/5- 2/5 – Easy – relaxed walking with plenty of time to explore, cook, and enjoy the experience.",
+          "Expect a Real Local Setting – farms, gardens, and kitchens are authentic working spaces rather than staged tourist facilities.",
+          "Come Ready to Participate – this experience is best when you’re happy to pick, prepare, cook, taste, and learn along the way.",
+          "Perfect for Food & Culture Lovers – especially suited to curious travelers who want genuine local interaction and a deeper taste of Sri Lankan life."
+        ],
+        "visas": [
+          "Not included"
+        ],
+        "accommodation": [
+          "Not included. Write us if you are want add"
+        ],
+        "joiningPoint": [
+          "Travelling Thrills Ella Visitor Center, Railway Station Road, Ella",
+          "or we do hotel pickup with in 2km from ella, bandarawela and haputale"
+        ]
+      },
+      "itinerary": []
+    }
+  ]
 }

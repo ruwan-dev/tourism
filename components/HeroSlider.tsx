@@ -2,30 +2,12 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import localFont from "next/font/local";
-
-const customTravelFont = localFont({
-  src: "../public/fonts/travelf1.otf",
-  display: "swap",
-});
 
 export default function HeroSlider() {
   const slides = [
-    {
-      title: "Explore",
-      subtitle: "Discover hidden wonders at every step",
-      bg: "/slide2.png"
-    },
-    {
-      title: "Experience",
-      subtitle: "Immerse yourself in local culture and traditions",
-      bg: "/slide1.png"
-    },
-    {
-      title: "Engage",
-      subtitle: "Connect with communities, create unforgettable memories",
-      bg: "/slide3.png"
-    }
+    { bg: "/slide2.png" },
+    { bg: "/slide1.png" },
+    { bg: "/slide3.png" }
   ];
 
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -38,7 +20,7 @@ export default function HeroSlider() {
   }, [slides.length]);
 
   return (
-    <section className="relative h-screen w-full overflow-hidden flex items-center justify-center text-white">
+    <div className="relative h-full min-h-[100dvh] w-full overflow-hidden flex items-center justify-center text-white">
       {slides.map((slide, index) => (
         <div
           key={index}
@@ -52,17 +34,6 @@ export default function HeroSlider() {
           
           {/* Dark Overlay */}
           <div className="absolute inset-0 bg-black/40" />
-
-          {/* Text Content */}
-          {/* 📌 වෙනස්කම 1: යටින් එන Icons වලට ඉඩ දීම සඳහා pb-20 md:pb-32 එකතු කර ප්‍රධාන අකුරු මඳක් ඉහළට ගෙන ඇත */}
-          <div className="relative z-20 flex flex-col items-center justify-center h-full text-center px-4 max-w-4xl mx-auto pb-20 md:pb-32">
-            <h1 className={`${customTravelFont.className} text-6xl md:text-9xl font-normal mb-4 tracking-wide drop-shadow-2xl text-white`}>
-              {slide.title}
-            </h1>
-            <p className="text-xl md:text-3xl font-light italic tracking-wide max-w-2xl text-gray-200 drop-shadow-md">
-              {slide.subtitle}
-            </p>
-          </div>
         </div>
       ))}
       
@@ -78,6 +49,6 @@ export default function HeroSlider() {
           />
         ))}
       </div>
-    </section>
+    </div>
   );
 }

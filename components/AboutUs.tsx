@@ -1,7 +1,7 @@
 // src/components/AboutUs.tsx
 export default function AboutUs() {
   return (
-    <section className="py-16 bg-white border-t">
+    <section id="about" className="py-16 bg-white border-t min-h-[100dvh] flex flex-col justify-center snap-start snap-always scroll-mt-20">
       <div className="max-w-4xl mx-auto px-4 text-center">
         <h2 className="text-3xl font-bold text-blue-900 mb-2">About Us</h2>
         <p className="text-amber-600 font-medium mb-6">Welcome to Travelling Thrills</p>

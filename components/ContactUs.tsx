@@ -18,7 +18,7 @@ export default function ContactUs() {
   };
 
   return (
-    <section className="bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+    <section id="contact" className="bg-gray-50 py-12 px-4 sm:px-6 lg:px-8 min-h-[100dvh] flex flex-col justify-center snap-start snap-always scroll-mt-20">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-extrabold text-gray-900 sm:text-4xl">
